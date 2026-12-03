@@ -1,0 +1,7 @@
+Plaintext
+langgraph>=1.2.25
+langchain-core>=1.8.5
+langchain-ollama>=1.2.0
+langchain-groq>=1.2.1
+typing-extensions>=4.16.0
+ipython
