@@ -4,7 +4,7 @@ An agentic task-management workflow built with **LangGraph**, **LangChain**, and
 
 ## Main File
 - [`todo_list_tasks_optimizer.ipynb`](./todo_list_tasks_optimizer.ipynb) — End-to-end LangGraph state machine, reward evaluator, and runnable task-optimisation demo.
-- - [`RL work_2.docx`](./RL%20work_2.docx) — MSc project report covering literature review, LangGraph architecture, reward evaluation, and limitations.
+- [`RL work_2.docx`](./RL%20work_2.docx) — MSc project report covering literature review, LangGraph architecture, reward evaluation, and limitations.
 
 ## How to Run
 
