@@ -12,3 +12,5 @@ An agentic task-management workflow built with **LangGraph**, **LangChain**, and
    git clone [https://github.com/paultaiwoo-data/todo-optimiser-langgraph.git](https://github.com/paultaiwoo-data/todo-optimiser-langgraph.git)
    cd todo-optimiser-langgraph
    pip install -r requirements.txt
+
+   - [`RL work_2.docx`](./RL%20work_2.docx) — MSc project report covering literature review, LangGraph architecture, reward evaluation, and limitations.
